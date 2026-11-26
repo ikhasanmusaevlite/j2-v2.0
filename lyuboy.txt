@@ -1,1 +1,3 @@
-qandaydir qatar /n ushinchi qatar
+qandaydir qatar 
+
+ ushinchi qatar
